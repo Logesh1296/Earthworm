@@ -1,0 +1,8 @@
+**
+!Dockerfile
+!requirements-serving.txt
+!src/
+!src/crop_disease/
+!src/crop_disease/__init__.py
+!src/crop_disease/api.py
+!src/crop_disease/serving.py

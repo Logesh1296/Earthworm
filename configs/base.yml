@@ -1,0 +1,12 @@
+# Historical notebook settings. The training CLI reads src/crop_disease/config.py.
+seed: 42
+img_size: [256, 256]
+batch_size: 32
+epochs_head: 5
+epochs_finetune: 6
+epochs_augmented: 3
+lr_head: 0.0001
+lr_finetune: 0.00001
+lr_augmented: 0.000001
+unfreeze_layers: 30
+patience: 3

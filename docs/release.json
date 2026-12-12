@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0",
+  "dataset": "emmarex/plantdisease",
+  "dataset_sha256": "522095e8ce4c67bc5530c791b597735245afaa12f0acb9e3f3e77bf56901673c",
+  "classes": [
+    "Pepper__bell___Bacterial_spot",
+    "Pepper__bell___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato_Bacterial_spot",
+    "Tomato_Early_blight",
+    "Tomato_Late_blight",
+    "Tomato_Leaf_Mold",
+    "Tomato_Septoria_leaf_spot",
+    "Tomato_Spider_mites_Two_spotted_spider_mite",
+    "Tomato__Target_Spot",
+    "Tomato__Tomato_YellowLeaf__Curl_Virus",
+    "Tomato__Tomato_mosaic_virus",
+    "Tomato_healthy"
+  ],
+  "split_counts": {
+    "train": 14441,
+    "validation": 3108,
+    "test": 3089
+  },
+  "artifacts": {
+    "reports/grouped_split_manifest.json": "d023d31aea1bfe6a3916f176f570414bbddc0d1e35b3298f82e0ba7d015c1ddc",
+    "models/full-resumed/best_model.keras": "bdc8c00cb8aded68b22afb390077f918cc160b997c8a88e34dbb0f3fab2b5844",
+    "models/full-resumed/class_names.txt": "8e74609558686af24767487a0b7b533e9ab7ed1b7b75b1005bc38705bba1ce29",
+    "reports/test/metrics.json": "5b745ed5b55c32d40f21854916a5d59aa312f802ac96593eae3a4d20df89ab92",
+    "reports/test/confusion_matrix.csv": "edadcc96cc843ebc7e730ace53791125545e9e0ade8e6bc2ddf0ef277deb9f44",
+    "models/deployment/model.tflite": "d30bf5b40d5c9d62516dd09cda117210007b71a7889b85321d49348110b1dc84",
+    "models/deployment/metadata.json": "364d52727a1befa2c8744a8336a4019c6cb796501d786e77dfa9859330eb854a",
+    "reports/deployment/benchmark.json": "dec4c27d0dfc5f01b157f9b732f79f0ae4d24ca27ac4734723d352b4ec845604",
+    "reports/deployment/http.json": "a28031044659c068f2601216b3c8488e93cba47cad07c7c653aad042cda3c449"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "samples": 45,
+  "top1_agreements": 45,
+  "max_reported_score_delta": 1.0251998901367188e-05,
+  "p50_request_ms": 19.014961000038966,
+  "p95_request_ms": 36.407371200016286,
+  "model_sha256": "d30bf5b40d5c9d62516dd09cda117210007b71a7889b85321d49348110b1dc84"
+}

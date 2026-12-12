@@ -1,0 +1,44 @@
+{
+  "samples": 45,
+  "top1_agreements": 45,
+  "max_abs_error": 9.655952453613281e-06,
+  "keras_bytes": 22096285,
+  "lite_bytes": 8958332,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "device": "CPU",
+  "lite_threads": 2,
+  "input": "pre-resized batch of one, warm calls",
+  "latency_ms": {
+    "keras": {
+      "p50": 64.00543400002334,
+      "p95": 89.5286907999889
+    },
+    "lite": {
+      "p50": 10.991816000000654,
+      "p95": 15.433037200000399
+    }
+  },
+  "architecture": "MobileNetV2",
+  "input_shape": [
+    1,
+    224,
+    224,
+    3
+  ],
+  "input_range": [
+    0,
+    255
+  ],
+  "source_sha256": "bdc8c00cb8aded68b22afb390077f918cc160b997c8a88e34dbb0f3fab2b5844",
+  "manifest_sha256": "d023d31aea1bfe6a3916f176f570414bbddc0d1e35b3298f82e0ba7d015c1ddc",
+  "model_sha256": "d30bf5b40d5c9d62516dd09cda117210007b71a7889b85321d49348110b1dc84",
+  "weights": "float32",
+  "output": "softmax",
+  "tensorflow": "2.21.0",
+  "cpu": "Intel Core i5-13420H, WSL2",
+  "candidate_float16": {
+    "accepted": false,
+    "observed_score_error": 0.01160116,
+    "absolute_tolerance": 0.01
+  }
+}
