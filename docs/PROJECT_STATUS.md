@@ -2,7 +2,7 @@
 
 ## Release status
 
-The evaluated checkpoint, deployment bundle and frozen split are recorded in [the release inventory](release.json). Phases 5–8 added repository setup, a model card, portfolio material, a tested FastAPI inference path, release verification, CI configuration and a monitoring and rollback guide. Public GitHub publication and hosted deployment require owner approval. Field accuracy and monitoring under real traffic remain unmeasured.
+The evaluated checkpoint, deployment bundle and frozen split are recorded in [the release inventory](release.json). Phases 5–8 added repository setup, a model card, portfolio material, a tested FastAPI inference path, release verification, CI configuration and a monitoring and rollback guide. The source is public on GitHub. Hosted deployment requires separate owner approval. Field accuracy and monitoring under real traffic remain unmeasured.
 
 ## Phases 1–4 · Training and held-out evaluation
 
@@ -55,4 +55,4 @@ The selected model classified 2,865 of 3,089 test images correctly (92.75% accur
 
 ## Release verification
 
-The float32 LiteRT export passed the 45-image validation check. Changing the JPEG decoder reduced the largest HTTP score difference from 0.12762 to 0.0000103, with all 45 top labels matching Keras. Eight local training and serving tests passed. A separate serving environment passed five tests and skipped the three training-only checks. Docker Desktop built the Linux image and served a validation JPEG with the correct release digest. The GitHub Actions workflow awaits its first hosted run. [Operations and measured results](OPERATIONS.md)
+The float32 LiteRT export passed the 45-image validation check. Changing the JPEG decoder reduced the largest HTTP score difference from 0.12762 to 0.0000103, with all 45 top labels matching Keras. Eight local training and serving tests passed. A separate serving environment passed five tests and skipped the three training-only checks. Docker Desktop built the Linux image and served a validation JPEG with the correct release digest. Both GitHub Actions jobs passed on the [initial public release run](https://github.com/Logesh1296/Earthworm/actions/runs/48974710834). [Operations and measured results](OPERATIONS.md)

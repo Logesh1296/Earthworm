@@ -102,6 +102,7 @@ Release verification expects the original evaluated artifacts at the paths in th
 
 ## Project guide
 
+- [Research paper with methods, error analysis and deployment results](docs/PAPER.md)
 - [Model card and attribution](docs/MODEL_CARD.md)
 - [Measured portfolio contributions](docs/PORTFOLIO.md)
 - [Engineering status and run history](docs/PROJECT_STATUS.md)
